@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loading... | Jump and Splash Party Rentals</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="product-page">
+    
+    <nav class="navbar">
+    <div class="nav-container">
+        <div class="logo"><img src="logo.png" alt="Logo"></div>
+
+        <div class="search-container desktop-only">
+            <input type="text" placeholder="Search 120+ items..." id="desktopSearchInput">
+            <button class="search-btn"><i class="fa fa-search"></i></button>
+        </div>
+
+        <ul class="nav-links" id="navMenu">
+            <div class="menu-close" id="menuClose"><i class="fa fa-times"></i></div>
+            
+            <li class="mobile-search-item">
+                <div class="search-container">
+                    <input type="text" placeholder="What are we looking for?">
+                    <i class="fa fa-search mobile-search-icon"></i>
+                </div>
+            </li>
+
+            <li><a href="index.html">Home</a></li>
+            <li><a href="store.html">Find Products</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+             <a href="https://www.facebook.com/share/182pUjwdAv/?mibextid=wwXIfr" rel="noopener noreferrer"> Visit our facebook page</a>
+        </ul>
+
+        <div class="nav-actions">
+            <a href="cart.html" class="cart-link">
+            <div class="cart-icon">
+                <i class="fa fa-shopping-cart"></i>
+                <span id="cart-count" class="cart-count-shared">0</span>
+            </div>
+            </a>
+            <div class="hamburger" id="hamburgerMenu">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </div>
+</nav>
+    <main class="container">
+    
+
+        <section class="product-essential">
+    <div class="product-gallery">
+        <div class="main-stage">
+            <div class="status-badge"><span class="dot"></span> Live Availability</div>
+            <img id="mainImage" src="" alt="Product Image">
+        </div>
+    </div>
+
+    <div class="product-info-panel">
+        <div class="product-header">
+            <span class="category-pill" id="prodSubCat">Water Slides</span>
+            <h1 id="prodTitle">The Nitro Racer</h1>
+            <div class="rating-summary">
+                <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                <span>(48 Verified Reviews)</span>
+            </div>
+        </div>
+
+        <div class="price-container">
+            <div class="price-main">
+                <span class="currency">$</span><span id="prodPrice" class="amount">---</span>
+            </div>
+            <div class="price-details">
+                <p class="period">Full Day Rental</p>
+                <p class="tax-info">+ Professional Setup Included</p>
+            </div>
+        </div>
+
+        <div class="product-highlights">
+            <div class="h-item"><i class="fa fa-check"></i> Dual Racing Lanes</div>
+            <div class="h-item"><i class="fa fa-check"></i> High-Speed Splash Zone</div>
+            <div class="h-item"><i class="fa fa-check"></i> Commercial Grade PVC</div>
+        </div>
+
+        <div class="specs-grid">
+            <div class="spec-box">
+                <label>Dimensions</label>
+                <span id="specSize">35ft x 15ft</span>
+            </div>
+            <div class="spec-box">
+                <label>Space Needed</label>
+                <span>+5ft all around</span>
+            </div>
+            <div class="spec-box">
+                <label>Power</label>
+                <span id="specPower">1 Dedicated Outlet</span>
+            </div>
+        </div>
+
+        <div class="description-section">
+            <h3>Overview</h3>
+            <p id="prodDesc">Loading description...</p>
+        </div>
+
+        <div class="action-area">
+            <button class="btn-book-now">
+                <span class="btn-text">Check Availability</span>
+                <span class="btn-icon"><i class="fa fa-arrow-right"></i></span>
+            </button>
+            <p class="guarantee-text"><i class="fa fa-lock"></i> No-Risk Booking. Free cancellation for rain.</p>
+        </div>
+    </div>
+</section>
+
+        <section class="social-proof">
+            <h3>Customer Love</h3>
+            <div id="reviewGrid" class="review-grid">
+                </div>
+        </section>
+
+        <section class="similar-items">
+            <h3>Similar To This Slide</h3>
+            <div id="similarGrid" class="product-grid">
+                </div>
+        </section>
+    </main>
+    <script src="cart-manager.js"></script>
+    <script src="product.js"></script>
+</body>
+</html>

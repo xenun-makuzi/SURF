@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jump and Splash Party Rentals | Inflatable Water Slides & More</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+    <div class="nav-container">
+        <div class="logo"><img src="logo.png" alt="Logo"></div>
+         <a href="https://www.facebook.com/share/182pUjwdAv/?mibextid=wwXIfr" rel="noopener noreferrer"> Our Facebook page</a>
+
+        <div class="search-container desktop-only">
+            <input type="text" placeholder="Search 120+ items..." id="desktopSearchInput">
+            <button class="search-btn"><i class="fa fa-search"></i></button>
+        </div>
+
+        <ul class="nav-links" id="navMenu">
+            <div class="menu-close" id="menuClose"><i class="fa fa-times"></i></div>
+            
+            <li class="mobile-search-item">
+                <div class="search-container">
+                    <input type="text" placeholder="What are we looking for?">
+                    <i class="fa fa-search mobile-search-icon"></i>
+                </div>
+            </li>
+
+            <li><a href="index.html">Home</a></li>
+            <li><a href="store.html">Find Products</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+             <a href="https://www.facebook.com/share/182pUjwdAv/?mibextid=wwXIfr" rel="noopener noreferrer"> Visit our facebook page</a>
+        </ul>
+
+        <div class="nav-actions">
+            <a href="cart.html" class="cart-link">
+            <div class="cart-icon">
+                <i class="fa fa-shopping-cart"></i>
+                <span id="cart-count" class="cart-count-shared">0</span>
+            </div>
+            </a>
+            <div class="hamburger" id="hamburgerMenu">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </div>
+</nav>
+    <section class="hero">
+        <video autoplay muted loop id="hero-video">
+            <source src="hero.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay">
+            <h1>Making Your Events More Memorable</h1>
+            <p>Premium Water Slides, Bouncy Castles & Event Rentals</p>
+            <div class="hero-btns">
+                <a href="store.html" class="btn primary">View Full Store</a>
+                <a href="contact.html" class="btn secondary">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <div class="trust-bar">
+        <div class="trust-item"><i class="fa fa-truck"></i> Free Delivery</div>
+        <div class="trust-item"><i class="fa fa-shield-virus"></i> Sanitized & Clean</div>
+        <div class="trust-item"><i class="fa fa-check-circle"></i> Fully Insured</div>
+    </div>
+
+    <main id="app">
+<section class="section-container">
+    <h2 class="section-title">Browse by Category</h2>
+    <div id="category-grid" class="category-grid">
+        </div>
+</section>
+
+<section class="section-container bg-light">
+    <div class="section-header">
+        <h2 class="section-title">Featured Rentals</h2>
+        <a href="store.html" class="view-more-btn">View All Store <i class="fa fa-arrow-right"></i></a>
+    </div>
+    <div id="spotlight-grid" class="product-grid">
+        </div>
+</section>
+
+<section class="field-videos section-container">
+    <div class="section-header-left">
+        <h2 class="section-title">See the Fun in Motion</h2>
+        <p>Real setups, real parties, real smiles. See our equipment in action!</p>
+    </div>
+    
+    <div class="video-masonry">
+        <div class="video-card">
+            <video muted loop onmouseover="this.play()" onmouseout="this.pause(); this.currentTime=0;">
+                <source src="act.mp4" type="video/mp4">
+            </video>
+            <div class="video-tag">Water Slide Fun</div>
+        </div>
+        <div class="video-card tall">
+            <video muted loop onmouseover="this.play()" onmouseout="this.pause(); this.currentTime=0;">
+                <source src="bh.mp4" type="video/mp4">
+            </video>
+            <div class="video-tag">Bouncy Castles</div>
+        </div>
+        <div class="video-card tall">
+            <video muted loop onmouseover="this.play()" onmouseout="this.pause(); this.currentTime=0;">
+                <source src="tnc.mp4" type="video/mp4">
+            </video>
+            <div class="video-tag">Tables and Chairs</div>
+        </div>
+        </div>
+</section>
+
+<section class="why-choose-us bg-dark">
+    <div class="section-container">
+        <h2 class="section-title light-text">Why [Company Name]?</h2>
+        <div class="features-grid">
+            <div class="feature-item">
+                <div class="feature-icon"><i class="fa fa-clock"></i></div>
+                <h3>Always On Time</h3>
+                <p>We guarantee setup at least 1 hour before your party starts. No waiting, no stress.</p>
+            </div>
+            
+            <div class="feature-item">
+                <div class="feature-icon"><i class="fa fa-soap"></i></div>
+                <h3>Deep Cleaned Every Time</h3>
+                <p>Our 4-step sanitization process ensures every slide is spotless and safe for your kids.</p>
+            </div>
+            
+            <div class="feature-item">
+                <div class="feature-icon"><i class="fa fa-heart"></i></div>
+                <h3>Family Owned & Operated</h3>
+                <p>We treat your event like our own. Customer service is our #1 priority.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="reviews section-container">
+    <h2 class="section-title">What Our Customers Say</h2>
+    <div class="review-highlights-videos">
+        <div class="video-card">
+            <video controls poster="video-thumb-1.jpg">
+                <source src="rev2.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="video-card">
+            <video controls poster="video-thumb-2.jpg">
+                <source src="rev1.mp4" type="video/mp4">
+            </video>
+        </div>
+    </div>
+
+    <div class="center-btn">
+        <a href="reviews.html" class="btn secondary border-btn">See More videos and installations</a>
+    </div>
+</section>
+
+<footer class="main-footer">
+    <div class="footer-container">
+        <div class="footer-brand">
+            <img src="logo-white.png" alt="Logo">
+            <p>Bringing the best party rentals to your home. Fully insured and family-owned.</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="store.html">Full Catalog</a></li>
+                <li><a href="reviews.html">Customer Reviews</a></li>
+                <li><a href="gallery.html">Safety Info</a></li>
+                <li><a href="contact.html">Book an Event</a></li>
+                 <a href="https://www.facebook.com/share/182pUjwdAv/?mibextid=wwXIfr" rel="noopener noreferrer"> Facebook page</a>
+            </ul>
+        </div>
+
+        <div class="footer-categories">
+            <h4>Rental Categories</h4>
+            <ul>
+                <li><a href="store.html?cat=pool">Water Slides</a></li>
+                <li><a href="store.html?cat=bounce">Bouncy Castles</a></li>
+                <li><a href="store.html?cat=tents">Event Tents</a></li>
+                <li><a href="store.html?cat=chairs">Tables & Chairs</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-contact">
+            <h4>Get In Touch</h4>
+            <p><i class="fa fa-phone"></i> (555) 123-4567</p>
+            <p><i class="fa fa-envelope"></i> hello@partyrentals.com</p>
+            <a href="https://www.facebook.com/share/182pUjwdAv/?mibextid=wwXIfr" rel="noopener noreferrer"> Visit our facebook page</a>
+          
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 Party Rental Pros. All Rights Reserved.</p>
+    </div>
+</footer>
+        </main>
+    <script src="cart-manager.js"></script> 
+    <script src="app.js"></script>
+
+    <!--Start of Tawk.to Script-->
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/6961a8aaddaeb2197dbdb29f/default';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+<!--End of Tawk.to Script-->
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Store | Jump and Splash Party Rentals</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <nav class="navbar">
+    <div class="nav-container">
+        <div class="logo"><img src="logo.png" alt="Logo"></div>
+
+        <div class="search-container desktop-only">
+            <input type="text" placeholder="Search 120+ items..." id="desktopSearchInput">
+            <button class="search-btn"><i class="fa fa-search"></i></button>
+        </div>
+
+        <ul class="nav-links" id="navMenu">
+            <div class="menu-close" id="menuClose"><i class="fa fa-times"></i></div>
+            
+            <li class="mobile-search-item">
+                <div class="search-container">
+                    <input type="text" placeholder="What are we looking for?">
+                    <i class="fa fa-search mobile-search-icon"></i>
+                </div>
+            </li>
+
+            <li><a href="index.html">Home</a></li>
+            <li><a href="store.html">Find Products</a></li>
+            <li><a href="reviews.html">Reviews</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <a href="cart.html" class="cart-link">
+            <div class="cart-icon">
+                <i class="fa fa-shopping-cart"></i>
+               <span id="cart-count" class="cart-count-shared">0</span>
+            </div>
+        </a>
+            <div class="hamburger" id="hamburgerMenu">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </div>
+</nav>
+    <header class="store-header">
+        <div class="video-background">
+            <video autoplay muted loop playsinline>
+                <source src="videos/store-drone.mp4" type="video/mp4">
+            </video>
+        </div>
+        <div class="header-content">
+            <span class="header-badge">Our Best Selection</span>
+            <h1>The Fun Starts <span class="highlight">Here</span></h1>
+            <p>Browse 120+ Premium Inflatables & Party Essentials</p>
+        </div>
+    </header>
+
+    <section class="store-filter-bar">
+        <div class="container filter-wrapper">
+            <div class="filter-group search-box">
+                <label><i class="fa fa-search"></i> Search Items</label>
+                <input type="text" id="searchInput" placeholder="Search by name (e.g. 'Nitro')...">
+            </div>
+
+            <div class="filter-group">
+                <label><i class="fa fa-filter"></i> Category</label>
+                <select id="categoryFilter">
+                    <option value="all">All Categories</option>
+                    </select>
+            </div>
+
+            <div class="filter-group">
+                <label><i class="fa fa-tags"></i> Price</label>
+                <select id="priceFilter">
+                    <option value="all">Any Price</option>
+                    <option value="low">Under $250</option>
+                    <option value="mid">$250 - $450</option>
+                    <option value="high">$450+</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label><i class="fa fa-sort"></i> Sort By</label>
+                <select id="sortOrder">
+                    <option value="newest">Newest First</option>
+                    <option value="priceLow">Price: Low to High</option>
+                    <option value="priceHigh">Price: High to Low</option>
+                </select>
+            </div>
+        </div>
+    </section>
+
+    <main class="container">
+        <div class="store-stats">
+            <p>Showing <span id="itemsCount">0</span> Items</p>
+        </div>
+        
+        <div id="storeGrid" class="product-grid">
+            </div>
+
+        <div class="pagination-container">
+            <button id="viewMoreBtn" class="btn-view-more">View More Rentals</button>
+        </div>
+    </main>
+
+    <section class="reviews-strip section-container">
+        <h2 class="section-title">Why People Love Us</h2>
+        <div class="review-grid" id="footerReviewGrid">
+            </div>
+    </section>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <img src="logo.png" alt="Logo">
+                <p>Our Premier family-owned inflatable rental company. Safe, clean, and always on time.</p>
+                <div class="social-icons">
+                    <i class="fab fa-facebook"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-tiktok"></i>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="store.html">Full Store</a></li>
+                    <li><a href="contact.html">Book Now</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact Us</h4>
+                <p><i class="fa fa-phone"></i> (555) 123-4567</p>
+                <p><i class="fa fa-envelope"></i> hello@partyrentals.com</p>
+                <a href="https://www.facebook.com/share/182pUjwdAv/?mibextid=wwXIfr" rel="noopener noreferrer"> Visit our facebook page</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Jump Splash Party Rentals. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="cart-manager.js"></script>
+    <script src="store.js"></script>
+</body>
+</html>

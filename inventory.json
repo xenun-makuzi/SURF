@@ -1,0 +1,1312 @@
+{
+  "products": [
+    {
+      "id": "ws01",
+      "name": "Tropic Racer",
+      "category": "Water Slides",
+      "sub_category": "Racing Slide",
+      "price": 325,
+      "image": "rs2.jpg",
+      "description": "High-speed competitive racing slide.",
+      "specs": {
+        "Dimensions": "35ft L x 15ft W x 18ft H (Other sizer available too)"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws02",
+      "name": "Blue Whale",
+      "category": "Water Slides",
+      "sub_category": "Racing Slide",
+      "price": 330,
+      "image": "rs3.jpg",
+      "description": "High-speed competitive blue demon.",
+      "specs": {
+        "Dimensions": "35ft L x 15ft W x 18ft H (Other sizer available too)"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws03",
+      "name": "Dual Safari lane",
+      "category": "Water Slides",
+      "sub_category": "Racing Slide",
+      "price": 335,
+      "image": "rs4.jpg",
+      "description": "High-speed competitive racing slide.",
+      "specs": {
+        "Dimensions": "35ft L x 15ft W x 18ft H (Other sizer available too)"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws04",
+      "name": "Blue Racer",
+      "category": "Water Slides",
+      "sub_category": "Racing Slide",
+      "price": 340,
+      "image": "rs5.jpg",
+      "description": "High-speed competitive racing slide.",
+      "specs": {
+        "Dimensions": "35ft L x 15ft W x 18ft H (Other sizer available too)"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws05",
+      "name": "Ghost Drop",
+      "category": "Water Slides",
+      "sub_category": "Racing Slide",
+      "price": 345,
+      "image": "rs6.jpg",
+      "description": "High-speed competitive racing slide.",
+      "specs": {
+        "Dimensions": "35ft L x 15ft W x 18ft H (Other sizer available too)"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws06",
+      "name": "Flame Hashira Slide",
+      "category": "Water Slides",
+      "sub_category": "Racing Slide",
+      "price": 350,
+      "image": "rs9.jpg",
+      "description": "High-speed competitive racing slide.",
+      "specs": {
+        "Dimensions": "35ft L x 15ft W x 18ft H (Other sizer available too)"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws07",
+      "name": "Last Man Standing",
+      "category": "Water Slides",
+      "sub_category": "Racing Slide",
+      "price": 355,
+      "image": "rs10.jpg",
+      "description": "High-speed competitive racing slide.",
+      "specs": {
+        "Dimensions": "35ft L x 15ft W x 18ft H (Other sizer available too)"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws08",
+      "name": "Reverse U lane",
+      "category": "Water Slides",
+      "sub_category": "Racing Slide",
+      "price": 360,
+      "image": "rs12.jpg",
+      "description": "High-speed competitive racing slide.",
+      "specs": {
+        "Dimensions": "35ft L x 15ft W x 18ft H (Other sizer available too)"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws09",
+      "name": "Blue Nation Combo Slide",
+      "category": "Water Slides",
+      "sub_category": "Racing Slide",
+      "price": 365,
+      "image": "rs13.jpg",
+      "description": "High-speed competitive racing slide.",
+      "specs": {
+        "Dimensions": "35ft L x 15ft W x 18ft H (Other sizer available too)"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws10",
+      "name": "Racing Water Slide 10",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 370,
+      "image": "ws10.jpg",
+      "description": "High-speed competitive racing slide.",
+      "specs": {
+        "Dimensions": "35ft L x 15ft W x 18ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws11",
+      "name": "Racing Water Slide 11",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 375,
+      "image": "ws11.jpg",
+      "description": "High-speed competitive racing slide.",
+      "specs": {
+        "Dimensions": "35ft L x 15ft W x 18ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws12",
+      "name": "Racing Water Slide 12",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 380,
+      "image": "ws12.jpg",
+      "description": "High-speed competitive racing slide.",
+      "specs": {
+        "Dimensions": "35ft L x 15ft W x 18ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws13",
+      "name": "Racing Water Slide 13",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 385,
+      "image": "ws13.jpg",
+      "description": "High-speed competitive racing slide.",
+      "specs": {
+        "Dimensions": "35ft L x 15ft W x 18ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws14",
+      "name": "Racing Water Slide 14",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 390,
+      "image": "ws14.jpg",
+      "description": "High-speed competitive racing slide.",
+      "specs": {
+        "Dimensions": "35ft L x 15ft W x 18ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws15",
+      "name": "Racing Water Slide 15",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 395,
+      "image": "ws15.jpg",
+      "description": "High-speed competitive racing slide.",
+      "specs": {
+        "Dimensions": "35ft L x 15ft W x 18ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws16",
+      "name": "Racing Water Slide 16",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 400,
+      "image": "ws16.jpg",
+      "description": "High-speed competitive racing slide.",
+      "specs": {
+        "Dimensions": "35ft L x 15ft W x 18ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws17",
+      "name": "Racing Water Slide 17",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 405,
+      "image": "ws17.jpg",
+      "description": "High-speed competitive racing slide.",
+      "specs": {
+        "Dimensions": "35ft L x 15ft W x 18ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws18",
+      "name": "Racing Water Slide 18",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 410,
+      "image": "ws18.jpg",
+      "description": "High-speed competitive racing slide.",
+      "specs": {
+        "Dimensions": "35ft L x 15ft W x 18ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws19",
+      "name": "Racing Water Slide 19",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 415,
+      "image": "ws19.jpg",
+      "description": "High-speed competitive racing slide.",
+      "specs": {
+        "Dimensions": "35ft L x 15ft W x 18ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws20",
+      "name": "Racing Water Slide 20",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 420,
+      "image": "ws20.jpg",
+      "description": "High-speed competitive racing slide.",
+      "specs": {
+        "Dimensions": "35ft L x 15ft W x 18ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws21",
+      "name": "Racing Water Slide 21",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 425,
+      "image": "ws21.jpg",
+      "description": "High-speed competitive racing slide.",
+      "specs": {
+        "Dimensions": "35ft L x 15ft W x 18ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws22",
+      "name": "Racing Water Slide 22",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 430,
+      "image": "ws22.jpg",
+      "description": "High-speed competitive racing slide.",
+      "specs": {
+        "Dimensions": "35ft L x 15ft W x 18ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws23",
+      "name": "Racing Water Slide 23",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 435,
+      "image": "ws23.jpg",
+      "description": "High-speed competitive racing slide.",
+      "specs": {
+        "Dimensions": "35ft L x 15ft W x 18ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws24",
+      "name": "Racing Water Slide 24",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 440,
+      "image": "ws24.jpg",
+      "description": "High-speed competitive racing slide.",
+      "specs": {
+        "Dimensions": "35ft L x 15ft W x 18ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws25",
+      "name": "Racing Water Slide 25",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 445,
+      "image": "ws25.jpg",
+      "description": "High-speed competitive racing slide.",
+      "specs": {
+        "Dimensions": "35ft L x 15ft W x 18ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws26",
+      "name": "Racing Water Slide 26",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 450,
+      "image": "ws26.jpg",
+      "description": "High-speed competitive racing slide.",
+      "specs": {
+        "Dimensions": "35ft L x 15ft W x 18ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws27",
+      "name": "Racing Water Slide 27",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 455,
+      "image": "ws27.jpg",
+      "description": "High-speed competitive racing slide.",
+      "specs": {
+        "Dimensions": "35ft L x 15ft W x 18ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws28",
+      "name": "Racing Water Slide 28",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 460,
+      "image": "ws28.jpg",
+      "description": "High-speed competitive racing slide.",
+      "specs": {
+        "Dimensions": "35ft L x 15ft W x 18ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws29",
+      "name": "Racing Water Slide 29",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 465,
+      "image": "ws29.jpg",
+      "description": "High-speed competitive racing slide.",
+      "specs": {
+        "Dimensions": "35ft L x 15ft W x 18ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws30",
+      "name": "Racing Water Slide 30",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 470,
+      "image": "ws30.jpg",
+      "description": "High-speed competitive racing slide.",
+      "specs": {
+        "Dimensions": "35ft L x 15ft W x 18ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws301",
+      "name": "Pool Water Slide 1",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 285,
+      "image": "ws31.jpg",
+      "description": "Water slide with pool landing.",
+      "specs": {
+        "Dimensions": "30ft L x 15ft W x 15ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws302",
+      "name": "Pool Water Slide 2",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 290,
+      "image": "ws32.jpg",
+      "description": "Water slide with pool landing.",
+      "specs": {
+        "Dimensions": "30ft L x 15ft W x 15ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws303",
+      "name": "Pool Water Slide 3",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 295,
+      "image": "ws33.jpg",
+      "description": "Water slide with pool landing.",
+      "specs": {
+        "Dimensions": "30ft L x 15ft W x 15ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws304",
+      "name": "Pool Water Slide 4",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 300,
+      "image": "ws34.jpg",
+      "description": "Water slide with pool landing.",
+      "specs": {
+        "Dimensions": "30ft L x 15ft W x 15ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws305",
+      "name": "Pool Water Slide 5",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 305,
+      "image": "ws35.jpg",
+      "description": "Water slide with pool landing.",
+      "specs": {
+        "Dimensions": "30ft L x 15ft W x 15ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws306",
+      "name": "Pool Water Slide 6",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 310,
+      "image": "ws36.jpg",
+      "description": "Water slide with pool landing.",
+      "specs": {
+        "Dimensions": "30ft L x 15ft W x 15ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws307",
+      "name": "Pool Water Slide 7",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 315,
+      "image": "ws37.jpg",
+      "description": "Water slide with pool landing.",
+      "specs": {
+        "Dimensions": "30ft L x 15ft W x 15ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws308",
+      "name": "Pool Water Slide 8",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 320,
+      "image": "ws38.jpg",
+      "description": "Water slide with pool landing.",
+      "specs": {
+        "Dimensions": "30ft L x 15ft W x 15ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws309",
+      "name": "Pool Water Slide 9",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 325,
+      "image": "ws39.jpg",
+      "description": "Water slide with pool landing.",
+      "specs": {
+        "Dimensions": "30ft L x 15ft W x 15ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws40",
+      "name": "Pool Water Slide 10",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 330,
+      "image": "ws40.jpg",
+      "description": "Water slide with pool landing.",
+      "specs": {
+        "Dimensions": "30ft L x 15ft W x 15ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws41",
+      "name": "Pool Water Slide 11",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 335,
+      "image": "ws41.jpg",
+      "description": "Water slide with pool landing.",
+      "specs": {
+        "Dimensions": "30ft L x 15ft W x 15ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws42",
+      "name": "Pool Water Slide 12",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 340,
+      "image": "ws42.jpg",
+      "description": "Water slide with pool landing.",
+      "specs": {
+        "Dimensions": "30ft L x 15ft W x 15ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws43",
+      "name": "Pool Water Slide 13",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 345,
+      "image": "ws43.jpg",
+      "description": "Water slide with pool landing.",
+      "specs": {
+        "Dimensions": "30ft L x 15ft W x 15ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws44",
+      "name": "Pool Water Slide 14",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 350,
+      "image": "ws44.jpg",
+      "description": "Water slide with pool landing.",
+      "specs": {
+        "Dimensions": "30ft L x 15ft W x 15ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws45",
+      "name": "Pool Water Slide 15",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 355,
+      "image": "ws45.jpg",
+      "description": "Water slide with pool landing.",
+      "specs": {
+        "Dimensions": "30ft L x 15ft W x 15ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws46",
+      "name": "Pool Water Slide 16",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 360,
+      "image": "ws46.jpg",
+      "description": "Water slide with pool landing.",
+      "specs": {
+        "Dimensions": "30ft L x 15ft W x 15ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws47",
+      "name": "Pool Water Slide 17",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 365,
+      "image": "ws47.jpg",
+      "description": "Water slide with pool landing.",
+      "specs": {
+        "Dimensions": "30ft L x 15ft W x 15ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws48",
+      "name": "Pool Water Slide 18",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 370,
+      "image": "ws48.jpg",
+      "description": "Water slide with pool landing.",
+      "specs": {
+        "Dimensions": "30ft L x 15ft W x 15ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+    {
+      "id": "ws49",
+      "name": "Pool Water Slide 19",
+      "category": "Water Slides",
+      "sub_category": "Pool Slides",
+      "price": 375,
+      "image": "ws49.jpg",
+      "description": "Water slide with pool landing.",
+      "specs": {
+        "Dimensions": "30ft L x 15ft W x 15ft H"
+      },
+      "upsell_ids": [
+        "gen-01"
+      ]
+    },
+        {
+      "id": "snow-01",
+      "name": "Snow Machine 1",
+      "category": "Snow Machines",
+      "sub_category": "Snow Effects",
+      "price": 90,
+      "image": "snow1.jpg",
+      "description": "Foam snow machine for events.",
+      "specs": {
+        "Coverage": "Up to 800 sq ft"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "snow-02",
+      "name": "Snow Machine 2",
+      "category": "Snow Machines",
+      "sub_category": "Snow Effects",
+      "price": 95,
+      "image": "snow2.jpg",
+      "description": "Foam snow machine for events.",
+      "specs": {
+        "Coverage": "Up to 800 sq ft"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "ch01",
+      "name": "Event Table 1",
+      "category": "Tables & Chairs",
+      "sub_category": "Tables & Chairs",
+      "price": 11,
+      "image": "ch1.jpg",
+      "description": "Standard folding event table.",
+      "specs": {
+        "Seats": "6–8"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "ch02",
+      "name": "Event Table 2",
+      "category": "Tables & Chairs",
+      "sub_category": "Tables & Chairs",
+      "price": 12,
+      "image": "ch2.jpg",
+      "description": "Standard folding event table.",
+      "specs": {
+        "Seats": "6–8"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "ch03",
+      "name": "Event Table 3",
+      "category": "Tables & Chairs",
+      "sub_category": "Tables & Chairs",
+      "price": 13,
+      "image": "ch3.jpg",
+      "description": "Standard folding event table.",
+      "specs": {
+        "Seats": "6–8"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "ch04",
+      "name": "Event Table 4",
+      "category": "Tables & Chairs",
+      "sub_category": "Tables & Chairs",
+      "price": 14,
+      "image": "ch4.jpg",
+      "description": "Standard folding event table.",
+      "specs": {
+        "Seats": "6–8"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "ch05",
+      "name": "Event Table 5",
+      "category": "Tables & Chairs",
+      "sub_category": "Tables & Chairs",
+      "price": 15,
+      "image": "ch5.jpg",
+      "description": "Standard folding event table.",
+      "specs": {
+        "Seats": "6–8"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "ch06",
+      "name": "Event Table 6",
+      "category": "Tables & Chairs",
+      "sub_category": "Tables & Chairs",
+      "price": 16,
+      "image": "ch6.jpg",
+      "description": "Standard folding event table.",
+      "specs": {
+        "Seats": "6–8"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "ch07",
+      "name": "Event Table 7",
+      "category": "Tables & Chairs",
+      "sub_category": "Tables & Chairs",
+      "price": 17,
+      "image": "ch7.jpg",
+      "description": "Standard folding event table.",
+      "specs": {
+        "Seats": "6–8"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "ch08",
+      "name": "Event Table 8",
+      "category": "Tables & Chairs",
+      "sub_category": "Tables & Chairs",
+      "price": 18,
+      "image": "ch8.jpg",
+      "description": "Standard folding event table.",
+      "specs": {
+        "Seats": "6–8"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "ch09",
+      "name": "Event Table 9",
+      "category": "Tables & Chairs",
+      "sub_category": "Tables & Chairs",
+      "price": 19,
+      "image": "ch9.jpg",
+      "description": "Standard folding event table.",
+      "specs": {
+        "Seats": "6–8"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "ch10",
+      "name": "Event Table 10",
+      "category": "Tables & Chairs",
+      "sub_category": "Tables & Chairs",
+      "price": 20,
+      "image": "ch1.jpg",
+      "description": "Standard folding event table.",
+      "specs": {
+        "Seats": "6–8"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "tent-01",
+      "name": "Event Tent 1",
+      "category": "Tents",
+      "sub_category": "Event Tents",
+      "price": 170,
+      "image": "tent1.jpg",
+      "description": "Professional outdoor event tent.",
+      "specs": {
+        "Size": "15x15 ft"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "tent-02",
+      "name": "Event Tent 2",
+      "category": "Tents",
+      "sub_category": "Event Tents",
+      "price": 220,
+      "image": "tent2.jpg",
+      "description": "Professional outdoor event tent.",
+      "specs": {
+        "Size": "20x20 ft"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "tent-03",
+      "name": "Event Tent 3",
+      "category": "Tents",
+      "sub_category": "Event Tents",
+      "price": 270,
+      "image": "tent3.jpg",
+      "description": "Professional outdoor event tent.",
+      "specs": {
+        "Size": "25x25 ft"
+      },
+      "upsell_ids": []
+    },
+  
+    {
+      "id": "bh01",
+      "name": "Kids Play House 1",
+      "category": "Play Houses",
+      "sub_category": "Kids Play Houses",
+      "price": 100,
+      "image": "bh1.jpg",
+      "description": "Colorful kids play house.",
+      "specs": {
+        "Ages": "3–8"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "bh02",
+      "name": "Kids Play House 2",
+      "category": "Play Houses",
+      "sub_category": "Kids Play Houses",
+      "price": 105,
+      "image": "bh2.jpg",
+      "description": "Colorful kids play house.",
+      "specs": {
+        "Ages": "3–8"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "bh03",
+      "name": "Kids Play House 3",
+      "category": "Play Houses",
+      "sub_category": "Kids Play Houses",
+      "price": 110,
+      "image": "bh3.jpg",
+      "description": "Colorful kids play house.",
+      "specs": {
+        "Ages": "3–8"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "bh04",
+      "name": "Kids Play House 4",
+      "category": "Play Houses",
+      "sub_category": "Kids Play Houses",
+      "price": 115,
+      "image": "bh4.jpg",
+      "description": "Colorful kids play house.",
+      "specs": {
+        "Ages": "3–8"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "bh05",
+      "name": "Kids Play House 5",
+      "category": "Play Houses",
+      "sub_category": "Kids Play Houses",
+      "price": 120,
+      "image": "bh5.jpg",
+      "description": "Colorful kids play house.",
+      "specs": {
+        "Ages": "3–8"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "bh06",
+      "name": "Kids Play House 6",
+      "category": "Play Houses",
+      "sub_category": "Kids Play Houses",
+      "price": 125,
+      "image": "bh6.jpg",
+      "description": "Colorful kids play house.",
+      "specs": {
+        "Ages": "3–8"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "bh07",
+      "name": "Kids Play House 7",
+      "category": "Play Houses",
+      "sub_category": "Kids Play Houses",
+      "price": 130,
+      "image": "bh7.jpg",
+      "description": "Colorful kids play house.",
+      "specs": {
+        "Ages": "3–8"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "bh08",
+      "name": "Kids Play House 8",
+      "category": "Play Houses",
+      "sub_category": "Kids Play Houses",
+      "price": 135,
+      "image": "bh8.jpg",
+      "description": "Colorful kids play house.",
+      "specs": {
+        "Ages": "3–8"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "bh09",
+      "name": "Kids Play House 9",
+      "category": "Play Houses",
+      "sub_category": "Kids Play Houses",
+      "price": 140,
+      "image": "bh9.jpg",
+      "description": "Colorful kids play house.",
+      "specs": {
+        "Ages": "3–8"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "bh10",
+      "name": "Kids Play House 10",
+      "category": "Play Houses",
+      "sub_category": "Kids Play Houses",
+      "price": 145,
+      "image": "bh10.jpg",
+      "description": "Colorful kids play house.",
+      "specs": {
+        "Ages": "3–8"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "bh11",
+      "name": "Kids Play House 10",
+      "category": "Play Houses",
+      "sub_category": "Kids Play Houses",
+      "price": 145,
+      "image": "bh11.jpg",
+      "description": "Colorful kids play house.",
+      "specs": {
+        "Ages": "3–8"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "bh12",
+      "name": "Kids Play House 10",
+      "category": "Play Houses",
+      "sub_category": "Kids Play Houses",
+      "price": 145,
+      "image": "bh12.jpg",
+      "description": "Colorful kids play house.",
+      "specs": {
+        "Ages": "3–8"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "bh13",
+      "name": "Kids Play House 10",
+      "category": "Play Houses",
+      "sub_category": "Kids Play Houses",
+      "price": 145,
+      "image": "bh13.jpg",
+      "description": "Colorful kids play house.",
+      "specs": {
+        "Ages": "3–8"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "bh14",
+      "name": "Kids Play House 10",
+      "category": "Play Houses",
+      "sub_category": "Kids Play Houses",
+      "price": 145,
+      "image": "bh14.jpg",
+      "description": "Colorful kids play house.",
+      "specs": {
+        "Ages": "3–8"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "bh15",
+      "name": "Kids Play House 10",
+      "category": "Play Houses",
+      "sub_category": "Kids Play Houses",
+      "price": 145,
+      "image": "bh15.jpg",
+      "description": "Colorful kids play house.",
+      "specs": {
+        "Ages": "3–8"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "bh16",
+      "name": "Kids Play House 10",
+      "category": "Play Houses",
+      "sub_category": "Kids Play Houses",
+      "price": 145,
+      "image": "bh16.jpg",
+      "description": "Colorful kids play house.",
+      "specs": {
+        "Ages": "3–8"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "bh17",
+      "name": "Kids Play House 10",
+      "category": "Play Houses",
+      "sub_category": "Kids Play Houses",
+      "price": 145,
+      "image": "bh17.jpg",
+      "description": "Colorful kids play house.",
+      "specs": {
+        "Ages": "3–8"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "bh18",
+      "name": "Kids Play House 10",
+      "category": "Play Houses",
+      "sub_category": "Kids Play Houses",
+      "price": 145,
+      "image": "bh18.jpg",
+      "description": "Colorful kids play house.",
+      "specs": {
+        "Ages": "3–8"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "bh19",
+      "name": "Kids Play House 10",
+      "category": "Play Houses",
+      "sub_category": "Kids Play Houses",
+      "price": 145,
+      "image": "bh19.jpg",
+      "description": "Colorful kids play house.",
+      "specs": {
+        "Ages": "3–8"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "bh20",
+      "name": "Kids Play House 10",
+      "category": "Play Houses",
+      "sub_category": "Kids Play Houses",
+      "price": 145,
+      "image": "bh20.jpg",
+      "description": "Colorful kids play house.",
+      "specs": {
+        "Ages": "3–8"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "gen-01",
+      "name": "Quiet Run Generator",
+      "category": "Equipment",
+      "sub_category": "Power",
+      "price": 95,
+      "image": "gen1.jpg",
+      "description": "Runs up to two blowers.",
+      "specs": {
+        "Fuel": "Gas Included"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "gen-01",
+      "name": "Quiet Run Generator",
+      "category": "Equipment",
+      "sub_category": "Power",
+      "price": 95,
+      "image": "gen2.jpg",
+      "description": "Runs up to two blowers.",
+      "specs": {
+        "Fuel": "Gas Included"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "gen-01",
+      "name": "Power Cable",
+      "category": "Equipment",
+      "sub_category": "Power",
+      "price": 95,
+      "image": "cord2.jpg",
+      "description": "Runs up to two blowers.",
+      "specs": {
+        "Fuel": "Gas Included"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "gen-01",
+      "name": "Electrical Cable",
+      "category": "Equipment",
+      "sub_category": "Power",
+      "price": 95,
+      "image": "cord1.jpg",
+      "description": "Long enough for all events.",
+      "specs": {
+        "Fuel": "Gas Included"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "pop20",
+      "name": "Pop Corn Stand",
+      "category": "Pop Corn Machine",
+      "sub_category": "Pop corn",
+      "price": 145,
+      "image": "pop.jpg",
+      "description": "Delicious pop corn for all.",
+      "specs": {
+        "Ages": "3–8"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "pop21",
+      "name": "Pop Corn Stand",
+      "category": "Pop Corn Machine",
+      "sub_category": "Pop corn",
+      "price": 145,
+      "image": "pop1.jpg",
+      "description": "Delicious pop corn for all.",
+      "specs": {
+        "Ages": "3–8"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "pop210",
+      "name": "Pop Corn Stand",
+      "category": "Pop Corn Machine",
+      "sub_category": "Pop corn",
+      "price": 145,
+      "image": "pop2.jpg",
+      "description": "Delicious pop corn for all.",
+      "specs": {
+        "Ages": "3–8"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "pop230",
+      "name": "Pop Corn Stand",
+      "category": "Pop Corn Machine",
+      "sub_category": "Pop corn",
+      "price": 145,
+      "image": "pop3.jpg",
+      "description": "Delicious pop corn for all.",
+      "specs": {
+        "Ages": "3–8"
+      },
+      "upsell_ids": []
+    },
+    {
+      "id": "pop280",
+      "name": "Pop Corn Stand",
+      "category": "Pop Corn Machine",
+      "sub_category": "Pop corn",
+      "price": 145,
+      "image": "popp.jpg",
+      "description": "Delicious pop corn for all.",
+      "specs": {
+        "Ages": "3–8"
+      },
+      "upsell_ids": []
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Your Booking |Jump and Splash Party Rentals</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+<body class="cart-page">
+
+    <div class="container cart-narrow-container">
+        <header class="cart-header">
+            <h1>Finalize Your Booking</h1>
+            <p>Review your selection and provide event details below.</p>
+        </header>
+
+        <div class="cart-vertical-stack">
+            <div class="summary-card">
+                <div class="availability-status">
+                    <span class="pulse-icon"></span>
+                    <span class="status-text">Reserved for you</span>
+                </div>
+                <div id="summaryContent">
+                    </div>
+            </div>
+
+            <form id="bookingForm" class="booking-form">
+                <div class="form-section">
+                    <h3><i class="fa fa-user"></i> Contact Information</h3>
+                    <div class="form-grid">
+                        <input type="text" name="user_name" placeholder="Full Name" required>
+                        <input type="email" name="user_email" placeholder="Email Address" required>
+                        <input type="tel" name="user_phone" placeholder="Phone Number" required>
+                        <input type="text" name="location" placeholder="Full Delivery Address" required>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3><i class="fa fa-calendar-alt"></i> Event Schedule</h3>
+                    <div class="form-grid">
+                        <div class="input-group">
+                            <label>Event Date</label>
+                            <input type="date" name="event_date" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Day of Week</label>
+                            <select name="event_day">
+                                <option value="Saturday">Saturday</option>
+                                <option value="Sunday">Sunday</option>
+                                <option value="Weekday">Weekday</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <input type="hidden" name="item_name" id="hiddenItemName">
+                <input type="hidden" name="total_price" id="hiddenTotalPrice">
+                <button type="submit" id="submitBtn" class="btn-proceed">
+                    Proceed to Confirm <i class="fa fa-arrow-right"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="cart-manager.js"></script>
+    <script src="cart.js"></script>
+</body>
+</html>

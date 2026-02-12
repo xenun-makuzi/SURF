@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Installations & Reviews | Jump and Splash Rentals</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        /* ===============================
+           NAVBAR
+        =============================== */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 14px 20px;
+            background: #fff;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-weight: 800;
+            font-size: 20px;
+            color: #0d6efd;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 18px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #222;
+            font-weight: 500;
+        }
+
+        .cart-icon {
+            position: relative;
+        }
+
+        .cart-count-shared {
+            position: absolute;
+            top: -6px;
+            right: -8px;
+            background: red;
+            color: white;
+            font-size: 12px;
+            min-width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+        .hamburger {
+            display: none;
+            font-size: 22px;
+            cursor: pointer;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                position: absolute;
+                top: 64px;
+                left: 0;
+                right: 0;
+                background: #fff;
+                flex-direction: column;
+                gap: 14px;
+                padding: 20px;
+                display: none;
+                box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+            }
+
+            .nav-links.show {
+                display: flex;
+            }
+
+            .hamburger {
+                display: block;
+            }
+        }
+
+        /* ===============================
+           HERO
+        =============================== */
+        .reviews-hero {
+            padding: 60px 20px;
+            text-align: center;
+            background: linear-gradient(135deg, #0d6efd, #084298);
+            color: white;
+        }
+
+        .reviews-hero h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .reviews-hero p {
+            max-width: 800px;
+            margin: auto;
+            opacity: 0.95;
+        }
+
+        /* ===============================
+           VIDEO GRID
+        =============================== */
+        .reviews-section {
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .reviews-section h2 {
+            text-align: center;
+            font-size: 26px;
+            margin-bottom: 30px;
+        }
+
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .video-card {
+            background: #fff;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 8px 22px rgba(0,0,0,0.1);
+        }
+
+        .video-card video {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            background: #000;
+        }
+
+        .video-info {
+            padding: 14px;
+        }
+
+        .video-info h4 {
+            font-size: 15px;
+            margin-bottom: 4px;
+        }
+
+        .video-info p {
+            font-size: 13px;
+            color: #666;
+        }
+
+        /* ===============================
+           FOOTER
+        =============================== */
+        footer {
+            background: #111;
+            color: #bbb;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        footer h4 {
+            color: #fff;
+            margin-bottom: 10px;
+        }
+
+        footer p {
+            font-size: 14px;
+            opacity: 0.85;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ===============================
+     NAVBAR
+=============================== -->
+<nav class="navbar">
+    <a href="index.html" class="logo">Jump and Splash Rentals</a>
+
+    <div class="hamburger" onclick="toggleMenu()">
+        <i class="fa fa-bars"></i>
+    </div>
+
+    <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="store.html">Store</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="cart.html" class="cart-icon">
+            <i class="fa fa-shopping-cart"></i>
+            <span class="cart-count-shared">0</span>
+        </a>
+    </div>
+</nav>
+
+<!-- ===============================
+     HERO
+=============================== -->
+<section class="reviews-hero">
+    <h1>Real Installations & Events</h1>
+    <p>
+        From empty fields to unforgettable parties.
+        Watch how we install, set up, and deliver amazing event experiences.
+    </p>
+</section>
+
+<!-- ===============================
+     BEFORE INSTALLATION
+=============================== -->
+<section class="reviews-section">
+    <h2>Before Installation</h2>
+    <div class="video-grid">
+        <script>
+            const beforeTitles = [
+                "Site Inspection",
+                "Measuring Event Space",
+                "Ground Preparation",
+                "Equipment Unloading",
+                "Safety Check Area",
+                "Layout Planning",
+                "Final Pre-Setup Review",
+                "Team Briefing"
+            ];
+
+            beforeTitles.forEach((title, i) => {
+                document.write(`
+                    <div class="video-card">
+                        <video controls>
+                            <source src="bef${i + 1}.mp4" type="video/mp4">
+                        </video>
+                        <div class="video-info">
+                            <h4>${title}</h4>
+                            <p>Preparing the site for a safe and smooth setup</p>
+                        </div>
+                    </div>
+                `);
+            });
+        </script>
+    </div>
+</section>
+
+<!-- ===============================
+     AFTER INSTALLATION
+=============================== -->
+<section class="reviews-section">
+    <h2>After Installation / Events Live</h2>
+    <div class="video-grid">
+        <script>
+            const afterTitles = [
+                "Ready castle",
+                "Bouncy Castle Fun",
+                "Racing Slide Ready",
+                "View of the Slides",
+                "Mini Layout",
+                "Field Event Setup",
+                "Birthday Celebration",
+                "Community Event",
+                "Complete Event Experience",
+                "Family Fun Day",
+                "Outdoor Festival",
+                "School Event Setup",
+                "Water Slide Action"
+            ];
+
+            afterTitles.forEach((title, i) => {
+                document.write(`
+                    <div class="video-card">
+                        <video controls>
+                            <source src="aft${i + 1}.mp4" type="video/mp4">
+                        </video>
+                        <div class="video-info">
+                            <h4>${title}</h4>
+                            <p>Installed, secured, and ready for fun</p>
+                        </div>
+                    </div>
+                `);
+            });
+        </script>
+    </div>
+</section>
+
+<!-- ===============================
+     FOOTER
+=============================== -->
+<footer>
+    <h4>Jump and Splash Rentals</h4>
+    <p>Professional party & event rentals you can trust.</p>
+    <p>&copy; 2026 Jump Splash. All rights reserved.</p>
+</footer>
+
+<!-- ===============================
+     SCRIPTS
+=============================== -->
+<script src="cart-manager.js"></script>
+<script>
+    function toggleMenu() {
+        document.getElementById('navLinks').classList.toggle('show');
+    }
+</script>
+
+</body>
+</html>
